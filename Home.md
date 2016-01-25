@@ -1,6 +1,7 @@
 Welcome to the spring16_datamining wiki!
 
  +# Details
+
  +
  +
  +* First Name: SiriChandhana
